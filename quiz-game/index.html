@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <div class="screen active screen-start">
+            <h1>Batch Quiz!</h1>
+            <p>Teste seu conhecimento sobre a rotina Batch</p>
+            <button id="start-btn">Começar</button>
+        </div>
+        <div class="screen screen-questions">
+            <h1 id="title-question">The Questions go here</h1>
+            <div class="info-game">
+                <p>Question <span class="current-question-view">1</span> of <span class="max-question-view">3</span></p>
+                <p>Score: <span class="score-view">0</span></p>
+            </div>
+            <div class="aswers-container">
+                <!-- the aswers go here -->
+            </div>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+        <div class="screen screen-results">
+            <h1>Quiz Results</h1>
+            <div class="results-container">
+                <p>Você acertou <span class="score-result">0</span> de <span class="max-question-result">5</span></p>
+                <h2 class="result-phrase">Frase sobre seu resultado</h2>
+            </div>
+            <button id="restart-btn">Reiniciar Quiz</button>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
